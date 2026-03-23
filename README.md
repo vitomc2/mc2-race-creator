@@ -4,6 +4,8 @@ Blender addon for creating race files (`.rac`) for **Midnight Club 2**.
 
 **Author:** TEK Vito · **Version:** 6.0 · **Blender:** 5.1+ (tested on 5.1.0)
 
+Video tutorial: https://www.youtube.com/watch?v=u2yTJfhfJZE
+
 ---
 
 ## Requirements
